@@ -1,0 +1,6 @@
+@Vista_Api_HostAddress = http://localhost:5120
+
+GET {{Vista_Api_HostAddress}}/WeatherForecast
+Accept: application/json
+
+###
