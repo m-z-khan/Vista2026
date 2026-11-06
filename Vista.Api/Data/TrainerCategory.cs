@@ -4,17 +4,15 @@ namespace Vista.Api.Data
 {
     public class TrainerCategory
     {
-        // Has a composite (compound) key that will be defined in TrainersDbContext
-
+        // Composite key is defined in TrainersDbContext.
         [Required]
         public int TrainerId { get; set; }
 
         [MaxLength(15)]
         public required string CategoryCode { get; set; }
 
-        // Placeholder for a navigation property to Trainer (one side of one-to-many)
+        public Trainer? Trainer { get; set; }
 
-        // See TrainersDbContext for Foreign Key (Fluent API) definition
-        // Placeholder for a navigation property to Category (one side of one-to-many)
+        public Category? Category { get; set; }
     }
 }

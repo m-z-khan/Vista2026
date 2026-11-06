@@ -13,8 +13,8 @@ namespace Vista.Api.Data
         public DateTime SessionDate { get; set; }
 
         [MaxLength(40)]
-        public string? BookingReference { get; set; } // Allow nulls
+        public string? BookingReference { get; set; }
 
-        // Placeholder for a navigation property to trainer (one side of one-to-many)
+        public Trainer? Trainer { get; set; }
     }
 }

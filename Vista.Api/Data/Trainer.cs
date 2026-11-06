@@ -10,10 +10,10 @@ namespace Vista.Api.Data
         public required string Name { get; set; }
 
         [MaxLength(50)]
-        public string? Location { get; set; } // The question mark allows nulls
+        public string? Location { get; set; }
 
-        // Placeholder for List of Trainer Categories (many side of one-to-many)
+        public List<TrainerCategory>? TrainerCategories { get; set; }
 
-        // Placeholder for List of Sessions (many side of one-to-many)
+        public List<Session>? Sessions { get; set; }
     }
 }
