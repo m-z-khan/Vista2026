@@ -2,7 +2,6 @@ using Vista.Api.Data;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
-var connectionString = builder.Configuration.GetConnectionString("TrainersDbContext") ?? throw new InvalidOperationException("Connection string 'TrainersDbContext' not found.");
 
 // Add services to the container.
 builder.Services.AddControllers();
