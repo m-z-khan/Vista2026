@@ -42,7 +42,7 @@
             _context.AddRange(trainerCatList);
             _context.SaveChanges();
 
-           var sessionList = new List<Session>() {
+            var sessionList = new List<Session>() {
                 new() { SessionId = 1, TrainerId = 1, SessionDate = new DateTime(2026, 1, 13) },
                 new() { SessionId = 2, TrainerId = 1, SessionDate = new DateTime(2026, 1, 14) },
                 new() { SessionId = 3, TrainerId = 1, SessionDate = new DateTime(2026, 1, 15) },
@@ -116,6 +116,50 @@
 
             _context.AddRange(sessionList);
             _context.SaveChanges();
+
+            // January 2027: additional session test data 
+            sessionList = new List<Session>() {
+                new() { TrainerId = 1, SessionDate = new DateTime(2027, 1, 13) },
+                new() { TrainerId = 1, SessionDate = new DateTime(2027, 1, 14) },
+                new() { TrainerId = 1, SessionDate = new DateTime(2027, 1, 15) },
+                new() { TrainerId = 1, SessionDate = new DateTime(2027, 1, 18) },
+                new() { TrainerId = 1, SessionDate = new DateTime(2027, 1, 19), BookingReference = "TST-2027-99" },
+                new() { TrainerId = 1, SessionDate = new DateTime(2027, 1, 20) },
+                new() { TrainerId = 1, SessionDate = new DateTime(2027, 1, 21) },
+                new() { TrainerId = 1, SessionDate = new DateTime(2027, 1, 22) },
+                new() { TrainerId = 1, SessionDate = new DateTime(2027, 1, 25) },
+                new() { TrainerId = 1, SessionDate = new DateTime(2027, 1, 26) },
+                new() { TrainerId = 2, SessionDate = new DateTime(2027, 1, 13) },
+                new() { TrainerId = 2, SessionDate = new DateTime(2027, 1, 14) },
+                new() { TrainerId = 2, SessionDate = new DateTime(2027, 1, 15) },
+                new() { TrainerId = 2, SessionDate = new DateTime(2027, 1, 18) },
+                new() { TrainerId = 2, SessionDate = new DateTime(2027, 1, 19) },
+                new() { TrainerId = 2, SessionDate = new DateTime(2027, 1, 20), BookingReference = "TST-2027-98" },
+                new() { TrainerId = 2, SessionDate = new DateTime(2027, 1, 21), BookingReference = "TST-2027-97" },
+                new() { TrainerId = 2, SessionDate = new DateTime(2027, 1, 22) },
+                new() { TrainerId = 2, SessionDate = new DateTime(2027, 1, 25) },
+                new() { TrainerId = 2, SessionDate = new DateTime(2027, 1, 26) },
+                new() { TrainerId = 3, SessionDate = new DateTime(2027, 1, 13) },
+                new() { TrainerId = 3, SessionDate = new DateTime(2027, 1, 14) },
+                new() { TrainerId = 3, SessionDate = new DateTime(2027, 1, 15) },
+                new() { TrainerId = 3, SessionDate = new DateTime(2027, 1, 18), BookingReference = "TST-2027-96" },
+                new() { TrainerId = 3, SessionDate = new DateTime(2027, 1, 19) },
+                new() { TrainerId = 3, SessionDate = new DateTime(2027, 1, 20) },
+                new() { TrainerId = 3, SessionDate = new DateTime(2027, 1, 21) },
+                new() { TrainerId = 3, SessionDate = new DateTime(2027, 1, 22) },
+                new() { TrainerId = 3, SessionDate = new DateTime(2027, 1, 25) },
+                new() { TrainerId = 3, SessionDate = new DateTime(2027, 1, 26), BookingReference = "TST-2027-94" },
+                new() { TrainerId = 4, SessionDate = new DateTime(2027, 1, 14) },
+                new() { TrainerId = 4, SessionDate = new DateTime(2027, 1, 15) },
+                new() { TrainerId = 4, SessionDate = new DateTime(2027, 1, 18), BookingReference = "TST-2027-95" },
+                new() { TrainerId = 4, SessionDate = new DateTime(2027, 1, 21) },
+                new() { TrainerId = 4, SessionDate = new DateTime(2027, 1, 22) },
+                new() { TrainerId = 4, SessionDate = new DateTime(2027, 1, 25) }
+            };
+
+            _context.AddRange(sessionList);
+            _context.SaveChanges();
+
         }
     }
 }
