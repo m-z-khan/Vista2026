@@ -1,8 +1,15 @@
-using Vista.Api.Data;
+using System.Text.Json.Serialization;
 using Microsoft.EntityFrameworkCore;
+using Vista.Api.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 var connectionString = builder.Configuration.GetConnectionString("TrainersDbContext") ?? throw new InvalidOperationException("Connection string 'TrainersDbContext' not found.");
+
+// Configure OpenAPI JSON options for .NET 10
+builder.Services.ConfigureHttpJsonOptions(options =>
+{
+    options.SerializerOptions.NumberHandling = JsonNumberHandling.Strict;
+});
 
 // Add services to the container.
 builder.Services.AddControllers();
