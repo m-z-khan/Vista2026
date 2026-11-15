@@ -6,6 +6,14 @@ namespace Vista.Web.Data
     {
         public class WorkshopStaff
         {
+            public int WorkshopId { get; set; }
+            [ValidateNever]
+            public Workshop? Workshop { get; set; }
+
+            public int StaffId { get; set; }
+            [ValidateNever]
+            public Staff? Staff { get; set; }
+
             public WorkshopStaff()
             {
             }
@@ -15,14 +23,6 @@ namespace Vista.Web.Data
                 WorkshopId = workshopId;
                 StaffId = staffId;
             }
-
-            public int WorkshopId { get; set; }
-            [ValidateNever]
-            public Workshop? Workshop { get; set; }
-
-            public int StaffId { get; set; }
-            [ValidateNever]
-            public Staff? Staff { get; set; }
 
         }
     }

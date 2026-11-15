@@ -7,6 +7,17 @@ namespace Vista.Web.Data
     public class Staff
     {
 
+        public int StaffId { get; set; }
+
+        [Required]
+        public string LastName { get; set; } = null!;
+
+        [Required]
+        public string FirstName { get; set; } = null!;
+
+        public List<WorkshopStaff>? Workshops { get; set; }
+
+
         public Staff()
         {
         }
@@ -17,16 +28,6 @@ namespace Vista.Web.Data
             LastName = lastName;
             FirstName = firstName;
         }
-
-        public int StaffId { get; set; }
-
-        [Required]
-        public string LastName { get; set; } = null!;
-
-        [Required]
-        public string FirstName { get; set; } = null!;
-
-        public List<WorkshopStaff>? Workshops { get; set; }
 
     }
 }
