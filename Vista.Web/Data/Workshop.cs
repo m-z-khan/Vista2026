@@ -8,7 +8,7 @@ namespace Vista.Web.Data
     public class Workshop
     {
 
-        public int WorkshopId { get; set; }
+        public int Id { get; set; }
 
         [Required]
         public string Name { get; set; } = string.Empty;
@@ -29,7 +29,7 @@ namespace Vista.Web.Data
         public Workshop(int workshopId, string name, DateTime dateAndTime, 
                                 string categoryCode)
         {
-            WorkshopId = workshopId;
+            Id = workshopId;
             Name = name;
             DateAndTime = dateAndTime;
             CategoryCode = categoryCode;

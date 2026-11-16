@@ -7,7 +7,7 @@ namespace Vista.Web.Data
     public class Staff
     {
 
-        public int StaffId { get; set; }
+        public int Id { get; set; }
 
         [Required]
         public string LastName { get; set; } = null!;
@@ -24,7 +24,7 @@ namespace Vista.Web.Data
 
         public Staff(int staffId, string lastName, string firstName)
         {
-            StaffId = staffId;
+            Id = staffId;
             LastName = lastName;
             FirstName = firstName;
         }
