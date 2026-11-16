@@ -1,6 +1,8 @@
 using Vista.Web.Data;
+using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
+var connectionString = builder.Configuration.GetConnectionString("WorkshopsContext") ?? throw new InvalidOperationException("Connection string 'WorkshopsContext' not found.");
 
 // Add services to the container.
 builder.Services.AddRazorPages();
