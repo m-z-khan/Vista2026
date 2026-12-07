@@ -1,0 +1,60 @@
+@page
+@model Vista.Web.Pages.WorkshopPages.IndexModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-page="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Workshop[0].Name)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Workshop[0].DateAndTime)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Workshop[0].CategoryCode)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Workshop[0].BookingRef)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Workshop[0].Staff)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Workshop) {
+        <tr>
+            <td>
+                @Html.DisplayFor(model => item.Name)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.DateAndTime)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.CategoryCode)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.BookingRef)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.Staff)
+            </td>
+            <td>
+                <a asp-page="./Edit" asp-route-id="@item.Id">Edit</a> |
+                <a asp-page="./Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-page="./Delete" asp-route-id="@item.Id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
